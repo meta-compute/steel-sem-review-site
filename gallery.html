@@ -1,0 +1,111 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fracture surface review · Steel SEM</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f6;color:#192f39;font:15px/1.45 system-ui,sans-serif;--sea:#00695f;--line:#d6e0e0}header{background:#fff;border-bottom:1px solid var(--line)}.wrap{width:min(94%,1390px);margin:auto;padding:22px 0}.row,nav,.tools,.model,.actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.row,.model,.actions{justify-content:space-between}.brand{font-weight:750;letter-spacing:.09em;color:var(--sea);font-size:12px}h1,h2,p{margin:0}h1{font-size:clamp(25px,3vw,38px);letter-spacing:-.04em}h2{font-size:21px}small,.meta,details,.hint{font-size:13px;color:#526670}a,summary{color:var(--sea);font-weight:600;cursor:pointer}a{text-underline-offset:3px}button,input,select,textarea,.btn{font:inherit;color:inherit;border:1px solid #bfcdcf;background:white;min-height:42px;border-radius:8px;padding:8px 12px;max-width:100%}button,.btn{cursor:pointer;font-weight:600;color:var(--sea);text-decoration:none;font-size:14px}button:hover,.btn:hover{background:#edf6f4}button:disabled{opacity:.55;cursor:wait}.main,.main:hover{background:var(--sea);color:white;border-color:var(--sea)}button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #e8ad54}label{font-size:13px;font-weight:600}label select,label input{display:block;font-weight:400;font-size:16px;width:100%;margin-top:4px}nav{align-items:end;gap:12px}nav label,.tools label{flex:1 1 150px}nav label:first-child{flex:1.35 1 190px}.tools{padding:14px 0;align-items:end}.tools[hidden],[hidden]{display:none!important}.progress{min-width:155px;font-size:14px}progress{display:block;width:100%;accent-color:var(--sea);height:10px;margin-top:6px}.stats{margin:18px 0 12px}.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:18px;align-items:start}
+article{background:white;border:1px solid var(--line);border-radius:14px;overflow:hidden;min-width:0}.pad{padding:14px 16px}.flag,.pill{display:inline-block;font-weight:600;font-size:12px;border-radius:6px;padding:3px 8px}.Field{color:#875317;background:#fff3d9}.Detail{background:#e8f0f3;color:#416070}.Label{background:#fbe3e1;color:#923d32}.photo{display:block;width:100%;padding:0;border:none;border-radius:0;background:#202426;cursor:zoom-in}img{display:block;width:100%;aspect-ratio:3/2;object-fit:contain}.model{font-size:14px;min-height:33px;flex-wrap:nowrap;gap:4px}.model>span:first-child{margin-right:auto}.score{width:51px;text-align:right;color:#526670;font-size:13px;font-variant-numeric:tabular-nums}.Ductile{background:#dcf3eb;color:#09624e}.Mixed{background:#eee9fa;color:#574086}.Brittle{background:#fce7df;color:#89351b}.evaluation{border-top:1px solid var(--line);padding-top:12px;margin-top:10px}.evaluation>.main{width:100%}.note{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;margin-top:7px}.link{border:0;padding:3px;min-height:34px;background:none;text-decoration:underline}.meta{padding-top:5px}details p{margin:8px 0;max-width:850px}.headinfo{margin:14px 0 0}.error{color:#9c3426;padding:8px 0}dialog{border:none;border-radius:16px;padding:18px;color:inherit;width:min(510px,96%);max-height:94dvh;overflow:auto}dialog::backdrop{background:#0a1b23af}dialog img{margin:10px auto;max-height:32vh;background:#171b1e;border-radius:6px}fieldset{border:0;padding:0;margin:12px 0;display:flex;gap:6px}legend{padding:0;font-weight:650;font-size:14px;margin-bottom:6px}fieldset label{flex:1;display:flex;align-items:center;justify-content:center;gap:5px;padding:11px 0;border:1px solid var(--line);border-radius:8px;cursor:pointer}fieldset input{width:16px;min-height:16px;margin:0;accent-color:var(--sea)}fieldset label:has(:checked){background:#e5f5ef;border-color:var(--sea)}textarea{display:block;resize:vertical;width:100%;font-size:16px;font-weight:400;margin:5px 0}form .actions{margin-top:12px}#zoom{width:min(850px,96%)}#zoom img{max-height:70vh}#notice{position:fixed;bottom:15px;left:50%;transform:translateX(-50%);background:#123b39;color:white;border-radius:8px;padding:10px 16px;z-index:4}
+@media(max-width:650px){.wrap{width:92%;padding:15px 0}nav,.tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}nav label:first-child{grid-column:1/-1}.progress{width:100%}button,select,input,.btn{min-height:44px}select{padding:7px 4px}.stats{margin-top:12px}dialog{padding:13px}.cards{grid-template-columns:1fr}.model{font-size:13px}fieldset label{font-size:12px}}
+</style>
+<header><div class="wrap"><div class="row"><span class="brand">STEEL SEM &nbsp; / &nbsp; Fe–16Mn–9Al–0.9C–5Ni</span><div class="row"><a class="btn" href="SHEETLINK" target="_blank" rel="noopener">Results sheet ↗</a><button id="csv">Export CSV</button></div></div>
+<div class="row"><h1>Fracture surface review</h1><div class="progress"><b id="done">Loading evaluations…</b><progress max="198" value="0" id="bar"></progress></div></div>
+<details class="headinfo"><summary>Flag key and review guide</summary>
+<p><b>Field</b> · Confirm that the fracture face is visible. <b>Detail</b> · Inspect the local fracture features. <b>Label</b> · Verify the condition for H5–H10. The folder says 1200°C and slide 8 says as rolled. These flags guide review and do not indicate fracture class.</p>
+<p>R = as rolled, L = 600°C, H = 1200°C. All images were acquired at 20 kV. Previews omit the footer. Check the original in Drive for the scale bar. Similarity groups and slide matches are provisional.</p>
+<p>Choose Hide predictions to classify images independently. The ChatGPT estimates use image previews and processing context.</p></details></div></header>
+<main class="wrap"><nav aria-label="Filter images"><label>Find image<input id="q" type="search" placeholder="ID or filename" autocomplete="off"></label><label>Condition<select id="folder"></select></label><label>Evaluation<select id="status"></select></label><label>Flag<select id="triage"></select></label><label>Magnification<select id="mag"></select></label><button id="more" aria-expanded="false" aria-controls="extra">More filters</button><button id="reset">Reset</button></nav>
+<div class="tools" id="extra" hidden></div><div class="row stats"><b id="count" aria-live="polite"></b><button id="hide" class="link">Hide predictions</button></div>
+<div id="error" role="alert" hidden>Couldn’t load evaluations. <button id="retry">Retry</button></div><div class="cards" id="grid"></div><p id="empty" hidden>No images match. Try another ID or reset the filters.</p></main>
+<dialog id="editor" aria-labelledby="title"><form id="form"><div class="row"><h2 id="title"></h2><button type="button" data-close aria-label="Close evaluation">✕</button></div><img id="preview" alt=""><div class="row"><small id="info"></small><a target="_blank" rel="noopener" id="original">Original ↗</a></div>
+<fieldset><legend>Fracture class (required)</legend><label><input type="radio" name="label" value="Ductile" required>Ductile</label><label><input type="radio" name="label" value="Brittle">Brittle</label><label><input type="radio" name="label" value="Mixed">Mixed</label></fieldset>
+<label>Notes (optional)<textarea id="notes" rows="3" maxlength="1200" placeholder="Features or observations"></textarea></label>
+<p class="error" id="issue" role="alert"></p><div class="actions"><button type="button" data-close>Cancel</button><button class="main" id="save">Save evaluation</button></div></form></dialog>
+<dialog id="zoom"><div class="row"><b id="ztitle"></b><button data-close>Close</button></div><img id="large" alt=""><a id="full" target="_blank" rel="noopener">Open original in Drive ↗</a></dialog><div id="notice" role="status" hidden></div>
+<script>
+const data=FRAME_DATA
+const $=id=>document.getElementById(id),labels=['Ductile','Brittle','Mixed'],byId=new Map(data.map(r=>[r.id,r]))
+const extra={detector:'Detector',prof:'Professor’s class',tinyvit21m:'TinyViT-21M',tip_adapter:'Tip-Adapter',astra:'ChatGPT Astra 6.3',astra_basis:'Visual evidence'}
+let reviews={},ready=false,visible=[],hidden=false,current,rev,seq=0,timer
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+const keys=['folder','status','triage','mag',...Object.keys(extra)]
+for(const k of keys){
+ if(extra[k])$('extra').insertAdjacentHTML('beforeend','<label>'+extra[k]+'<select id="'+k+'"></select></label>')
+ let list=k==='status'?['Pending','Evaluated']:k==='prof'?labels:[...new Set(data.map(r=>r[k]))]
+ if(k==='mag')list.sort((a,b)=>a-b)
+ $(k).add(new Option('All',''))
+ for(const x of list)$(k).add(new Option(k==='mag'?x.toLocaleString('en-US')+'×':x,x))
+ $(k).onchange=render
+}
+const pill=x=>'<span class="pill '+x+'">'+x+'</span>'
+function card(r){
+ const a=reviews[r.id],m=r.mag.toLocaleString('en-US')+'×'
+ const model=(k,name)=>'<div class="model"><span>'+name+'</span>'+pill(r[k])+'<span class="score">'+(k==='astra'?'':(100*r[k+'_confidence']).toFixed(1)+'%')+'</span></div>'
+ return `<article data-id="${r.id}"><div class="row pad"><b>${r.id} · ${r.folder}</b><span class="flag ${r.triage}">${r.triage}</span></div>
+ <button class="photo" data-action="zoom" aria-label="Enlarge ${r.id}"><img loading="lazy" src="/images/${r.id}.jpg" alt="${r.file}"></button>
+ <div class="pad"><div class="row"><b>${m} · ${r.detector}</b><a target="_blank" rel="noopener" href="${r.source}">Original ↗</a></div>
+ <details class="meta"><summary>${r.file}</summary><p>${r.mode} · ${r.width_um} µm wide · Group ${r.view_group}<br>${r.slide?'Slide '+r.slide:'No matched slide'} · ${r.similar?'Similar to '+r.similar:'No close match'}</p></details>
+ ${hidden?'':model('tinyvit21m','TinyViT-21M')+model('tip_adapter','Tip-Adapter')+model('astra','ChatGPT Astra 6.3')}
+ <div class="evaluation">${a?.label?`<div class="model"><span>Professor’s prediction</span>${pill(a.label)}<button class="link" data-action="edit">Edit</button></div>${a.notes?'<p class="note">'+esc(a.notes)+'</p>':''}`:`<button class="main" data-action="edit" ${ready?'':'disabled'}>${ready?'Evaluate':'Awaiting evaluations'}</button>`}</div>
+ ${hidden?'':`<details class="meta"><summary>AI review notes · ${r.astra_basis}</summary><p>${r.astra_note}</p></details>`}</div></article>`
+}
+function value(r,k){let a=reviews[r.id];return k==='status'?(a?.label?'Evaluated':'Pending'):k==='prof'?a?.label:r[k]}
+function render(){
+ let q=$('q').value.trim().toLowerCase(),ids=q.split(/[ ,]+/),active=keys.filter(k=>$(k).value)
+ visible=data.filter(r=>active.every(k=>String(value(r,k))===$(k).value)&&(!q||r.file.toLowerCase().includes(q)||(ids.every(s=>/^[rlh]\d+$/.test(s))?ids.includes(r.id.toLowerCase()):r.id.toLowerCase().startsWith(q))))
+ $('grid').innerHTML=visible.map(card).join('')
+ $('count').textContent=visible.length+' of 198 images'
+ $('empty').hidden=!!visible.length
+ $('bar').value=Object.keys(reviews).length
+ if(ready)$('done').textContent=$('bar').value+' of 198 evaluated'
+ $('more').textContent=($('extra').hidden?'More':'Fewer')+' filters'+(active.some(k=>extra[k])?' ('+active.filter(k=>extra[k]).length+')':'')
+ $('csv').disabled=!ready||!visible.length
+}
+$('more').onclick=()=>{$('extra').hidden=!$('extra').hidden;$('more').setAttribute('aria-expanded',!$('extra').hidden);render()}
+$('hide').onclick=()=>{hidden=!hidden;$('hide').textContent=hidden?'Show predictions':'Hide predictions';render()}
+$('reset').onclick=()=>{for(let k of [...keys,'q'])$(k).value='';render()}
+$('q').oninput=render
+async function refresh(){
+ const token=++seq
+ try{let res=await fetch('/api/reviews',{cache:'no-store'});if(!res.ok)throw Error()
+ const arr=await res.json();if(seq!==token)return
+ const next=Object.fromEntries(arr.map(a=>[a.id,a]))
+ $('error').hidden=true
+ if(!ready||JSON.stringify(next)!==JSON.stringify(reviews)){ready=true;reviews=next;render()}
+ }catch{if(seq===token){$('error').hidden=false;if(!ready)$('done').textContent='Evaluations unavailable'}}
+}
+$('retry').onclick=refresh
+window.addEventListener('focus',()=>{if(!$('editor').open)refresh()})
+document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>b.closest('dialog').close())
+$('grid').onclick=e=>{
+ let b=e.target.closest('[data-action]');if(!b)return
+ let r=byId.get(b.closest('article').dataset.id),a=reviews[r.id],src='/images/'+r.id+'.jpg'
+ if(b.dataset.action==='zoom'){$('ztitle').textContent=r.id+' · '+r.file;$('large').src=src;$('full').href=r.source;$('zoom').showModal();return}
+ if(!ready)return
+ current=r.id;rev=a?.rev||0
+ $('form').reset();$('issue').textContent='';$('title').textContent=(a?'Edit evaluation · ':'Evaluate ')+r.id
+ $('save').textContent=a?'Save changes':'Save evaluation'
+ $('preview').src=src;$('original').href=r.source;$('info').textContent=r.folder+' · '+r.mag+'× · '+r.detector
+ if(a)$('form').elements.namedItem('label').value=a.label
+ $('notes').value=a?.notes||'';$('editor').showModal()
+}
+$('editor').oncancel=e=>{if($('save').disabled)e.preventDefault()}
+$('form').onsubmit=async e=>{
+ e.preventDefault();if($('save').disabled)return
+ const body=JSON.stringify({id:current,rev,label:new FormData(e.target).get('label'),notes:$('notes').value})
+ const buttons=e.target.querySelectorAll('button,textarea,input')
+ buttons.forEach(b=>b.disabled=true);$('issue').textContent='';seq++
+ try{
+ let res=await fetch('/api/reviews',{method:'POST',headers:{'Content-Type':'application/json'},body})
+ if(res.status===409){await refresh();$('issue').textContent='Someone edited this image. Copy your notes, close this form and reopen the latest evaluation.';return}
+ if(!res.ok)throw Error()
+ let saved=await res.json();if(saved.id!==current)throw Error()
+ reviews[current]=saved;$('editor').close();render()
+ $('notice').textContent='Saved evaluation for '+current;$('notice').hidden=false;clearTimeout(timer);timer=setTimeout(()=>$('notice').hidden=true,3000)
+ }catch{$('issue').textContent='Save could not be confirmed. Check your connection and try again.'}
+ finally{buttons.forEach(b=>b.disabled=false)}
+}
+$('csv').onclick=()=>{
+ const rows=visible.map(r=>{let a=reviews[r.id];return {...r,professor_class:a?.label||'',professor_notes:a?.notes||'',updated_utc:a?.updated||''}})
+ const cols=Object.keys(rows[0]),cell=v=>'"'+String(v).replace(/^([\s]*[=+@-])/,"'$1").replaceAll('"','""')+'"'
+ const url=URL.createObjectURL(new Blob(['\ufeff'+[cols.join(','),...rows.map(r=>cols.map(k=>cell(r[k])).join(','))].join('\r\n')],{type:'text/csv;charset=utf-8'}))
+ let a=document.createElement('a');a.href=url;a.download='Steel-SEM-review.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),5000)
+}
+render();refresh()
+</script></html>
